@@ -7,7 +7,7 @@ FASTBUILD
 Tooling to help build code on PC and generate visual studio solutions
 
 ***
-PUREBOT</br>
+PUREBOT<br>
 Code build system - includes C compiler, Assembler and linker
 [PUREBOT](https://github.com/ReservoirGods/TOOLS.RG/wiki/Purebot)
 ***
