@@ -1,4 +1,4 @@
-TOOLS.RG<br>
+<center>TOOLS.RG</center><br>
 
 This is a collection of tools for Atari ST/TT/Falcon development using GODLIB.
 
