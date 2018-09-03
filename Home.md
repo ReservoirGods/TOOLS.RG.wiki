@@ -8,8 +8,8 @@ Tooling to help build code on PC and generate visual studio solutions
 
 ***
 PUREBOT<br>
-Code build system - includes C compiler, Assembler and linker
-[PUREBOT](https://github.com/ReservoirGods/TOOLS.RG/wiki/Purebot)
+Code build system - includes C compiler, Assembler and linker<br>
+[User guide](https://github.com/ReservoirGods/TOOLS.RG/wiki/Purebot)
 ***
 PURE_C<br>
 Headers and libraries from PURE C. Includes standard C headers and libs used by GODLIB.
